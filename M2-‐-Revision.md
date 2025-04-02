@@ -27,7 +27,8 @@ Adrian Hauser
 
 
 # Rest Specification
-- [ ] endpoints to manage emergency contacts and user preferences
-- [ ] endpoints to edit/delete single routes
-- [ ] Very few endpoints require providing an auth token, is this intended?
-- [ ] 
+All
+- [ ] Very few endpoints require providing an auth token, is this intended? No, implied
+- [ ] Only your user table specifies what happens in case of errors (id not found, etc.), also specify this for the other endpoints
+
+
