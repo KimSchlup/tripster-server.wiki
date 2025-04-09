@@ -22,7 +22,7 @@ password\<string\>,
 *mail\<string\>,  
 *receiveNotifications\<boolean\>  
 
-◀️ Response Body User:  
+Response Body User ◀️:  
 userId\<long\>,  
 username\<string\>,    
 firstName\<string\>, 
@@ -47,7 +47,7 @@ userPreferences
 | /auth/logout | POST | token\<string\> | Header | 204 |  | User logout |
 
 
-◀️ Response Body User:  
+Response Body User ◀️:  
 userId\<long\>,  
 username\<string\>,    
 firstName\<string\>, 
@@ -77,10 +77,10 @@ userPreferences
 
 ▶️ Request Body Roadtrip:  
 name\<string\>,  
-description\<string\>  
+*description\<string\>  
 
 
-◀️ Response Body Roadtrip:  
+Response Body Roadtrip ◀️:  
 roadtripId\<long\>,  
 name\<string\>,  
 description\<string\>  
@@ -91,10 +91,18 @@ description\<string\>
 
 | Mapping | Method | Parameter | Type | Code | Response | Description |
 |---------|--------|-----------|------|------|----------|-------------|
-| /roadtrips/{roadtripId}/members | POST | userId\<long\> | Body | 201 | Member added | Invite user to Roadtrip / create RoadtripMember |
-| /roadtrips/{roadtripId}/members | GET | | | 200 | List\<User\> | Retrieve all members of a roadtrip |
+| /roadtrips/{roadtripId}/members | POST | userId\<long\> | Body | 201 | RoadtripMember | Invite user to Roadtrip / create RoadtripMember |
+| /roadtrips/{roadtripId}/members | GET | | | 200 | List\<User\> | List<RoadtripMember> |
 | /roadtrips/{roadtripId}/members/{userId} | DELETE | userId\<long\> | Path | 204 |  | Remove user from roadtrip |
-| /roadtrips/{roadtripId}/members/{userId} | PUT | userId\<long\> | Body | 200 |  | Accept or decline invitation |
+| /roadtrips/{roadtripId}/members/{userId} | PUT | userId\<long\> | Body | 200 | RoadtripMember | Accept or decline invitation |
+
+▶️ Request Body RoadtripMember:  
+userId\<long\>
+
+Response Body RoadtripMember ◀️:  
+userId\<long\>,  
+roadtripId\<long\>,  
+invitationStatus\<InvitationStatus\>  
 
 ---
 
