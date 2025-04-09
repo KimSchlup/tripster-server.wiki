@@ -1,6 +1,10 @@
 
 # API Endpoints
 
+This is the reference for the API Endpoints of MapMates Backend.
+Request ▶️ and Response ◀️ Bodies are documented under each specification. <br> The \'*\' stands for optional.
+
+
 ## Users Table
 
 | Mapping | Method | Parameter | Type | Code | Response | Description |
