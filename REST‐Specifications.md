@@ -13,7 +13,7 @@
 | /users/{userId} | PUT | User | Body | 404 | Error: reason\<string\> | User not found |
 | /users/{userId} | DELETE | userId\<long\> | Path | 204 |  | Delete user |
 
-▶️ Request Body User:    
+**▶️ Request Body User:**    
 username\<string\>,  
 firstName\<string\>,  
 lastName\<string\>,  
@@ -22,7 +22,7 @@ password\<string\>,
 *mail\<string\>,  
 *receiveNotifications\<boolean\>  
 
-Response Body User ◀️:  
+**Response Body User ◀️:**   
 userId\<long\>,  
 username\<string\>,    
 firstName\<string\>, 
@@ -47,7 +47,7 @@ userPreferences
 | /auth/logout | POST | token\<string\> | Header | 204 |  | User logout |
 
 
-Response Body User ◀️:  
+**Response Body User ◀️:**  
 userId\<long\>,  
 username\<string\>,    
 firstName\<string\>, 
@@ -75,12 +75,12 @@ userPreferences
 | /roadtrips/{roadtripId} | PUT | Roadtrip data | Body | 204 |  | Update a roadtrip |
 | /roadtrips/last_change | GET | roadtripId\<long\> | Path | 200 | dict{checklist:,map:} | Retrieve last modification times |
 
-▶️ Request Body Roadtrip:  
+**▶️ Request Body Roadtrip:**  
 name\<string\>,  
 *description\<string\>  
 
 
-Response Body Roadtrip ◀️:  
+**Response Body Roadtrip ◀️:**  
 roadtripId\<long\>,  
 name\<string\>,  
 description\<string\>  
@@ -96,10 +96,10 @@ description\<string\>
 | /roadtrips/{roadtripId}/members/{userId} | DELETE | userId\<long\> | Path | 204 |  | Remove user from roadtrip |
 | /roadtrips/{roadtripId}/members/{userId} | PUT | userId\<long\> | Body | 200 | RoadtripMember | Accept or decline invitation |
 
-▶️ Request Body RoadtripMember:  
+**▶️ Request Body RoadtripMember:**  
 userId\<long\>
 
-Response Body RoadtripMember ◀️:  
+**Response Body RoadtripMember ◀️:**  
 userId\<long\>,  
 roadtripId\<long\>,  
 invitationStatus\<InvitationStatus\>  
