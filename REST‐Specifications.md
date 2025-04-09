@@ -13,6 +13,30 @@
 | /users/{userId} | PUT | User | Body | 404 | Error: reason\<string\> | User not found |
 | /users/{userId} | DELETE | userId\<long\> | Path | 204 |  | Delete user |
 
+▶️ Request Body User:    
+username\<string\>,  
+firstName\<string\>,  
+lastName\<string\>,  
+password\<string\>,  
+*phoneNumber\<string\>,  
+*mail\<string\>,  
+*receiveNotifications\<boolean\>  
+
+◀️ Response Body User:  
+userId\<long\>,  
+username\<string\>,    
+firstName\<string\>, 
+lastName\<string\>,  
+password\<string\>,  
+phoneNumber\<string\>, 
+mail\<string\>,  
+receiveNotifications\<boolean\>, 
+token\<string\>,  
+status\<UserStatus\>,  
+receiveNotifications\<boolean\>,
+creationDate\<Date\>,  
+userPreferences
+
 ---
 
 ## Authentication Table
@@ -21,6 +45,22 @@
 |---------|--------|-----------|------|------|----------|-------------|
 | /auth/login | POST | username\<string\>, password\<string\> | Body | 200 | User (*) | User login |
 | /auth/logout | POST | token\<string\> | Header | 204 |  | User logout |
+
+
+◀️ Response Body User:  
+userId\<long\>,  
+username\<string\>,    
+firstName\<string\>, 
+lastName\<string\>,  
+password\<string\>,  
+phoneNumber\<string\>, 
+mail\<string\>,  
+receiveNotifications\<boolean\>, 
+token\<string\>,  
+status\<UserStatus\>,  
+receiveNotifications\<boolean\>,
+creationDate\<Date\>,  
+userPreferences
 
 ---
 
@@ -34,6 +74,16 @@
 | /roadtrips/{roadtripId} | DELETE | roadtripId\<long\> | Path | 204 |  | Delete a roadtrip |
 | /roadtrips/{roadtripId} | PUT | Roadtrip data | Body | 204 |  | Update a roadtrip |
 | /roadtrips/last_change | GET | roadtripId\<long\> | Path | 200 | dict{checklist:,map:} | Retrieve last modification times |
+
+▶️ Request Body Roadtrip:  
+name\<string\>,  
+description\<string\>  
+
+
+◀️ Response Body Roadtrip:  
+roadtripId\<long\>,  
+name\<string\>,  
+description\<string\>  
 
 ---
 
