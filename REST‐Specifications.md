@@ -103,8 +103,8 @@ description\<string\>
 **Response Body RoadtripSettings ◀️:**  
 roadtripSettingsId\<long\>,  
 roadtripId\<long\>,  
-basemapType\<BasemapType\>",  
-decisionProcess\<DecisionProcess\>",  
+basemapType\<BasemapType\>,  
+decisionProcess\<DecisionProcess\>,  
 boundingBox\<\>,  
 startDate\<Date\>,  
 endDate\<Date\>
