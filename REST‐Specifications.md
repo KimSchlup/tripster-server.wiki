@@ -100,12 +100,20 @@ description\<string\>
 | /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 404 | Error: reason\<string\> | Roadtrip not found  |
 | /roadtrips/{roadtripId}/settings | PUT| RoadtripSettings | Path | 204 |  | Update roadtrip |
 
+
+**RequestBody RoadtripSettings ◀️:**  
+basemapType\<BasemapType\>,  
+decisionProcess\<DecisionProcess\>,  
+boundingBox\<GeoJSON\>,  
+startDate\<Date\>,  
+endDate\<Date\>
+
 **Response Body RoadtripSettings ◀️:**  
 roadtripSettingsId\<long\>,  
 roadtripId\<long\>,  
 basemapType\<BasemapType\>,  
 decisionProcess\<DecisionProcess\>,  
-boundingBox\<\>,  
+boundingBox\<GeoJSON\>,  
 startDate\<Date\>,  
 endDate\<Date\>
 
