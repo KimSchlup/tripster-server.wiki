@@ -91,6 +91,26 @@ description\<string\>
 
 ---
 
+## RoadtripSettings Table
+
+| Mapping | Method | Parameter | Type | Code | Response | Description |
+|---------|--------|-----------|------|------|----------|-------------|
+| /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 200 | RoadtripSettings (*) | Retrieve a specific roadtrip |
+| /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 403 | Error: reason\<string\> | Only the roadtrip owner can access the settings  |
+| /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 404 | Error: reason\<string\> | Roadtrip not found  |
+| /roadtrips/{roadtripId}/settings | PUT| RoadtripSettings | Path | 204 |  | Update roadtrip |
+
+**Response Body RoadtripSettings ◀️:**  
+roadtripSettingsId\<long\>,  
+roadtripId\<long\>,  
+basemapType\<BasemapType\>",  
+decisionProcess\<DecisionProcess\>",  
+boundingBox\<\>,  
+startDate\<Date\>,  
+endDate\<Date\>
+
+---
+
 ## Roadtrip Members Table
 
 | Mapping | Method | Parameter | Type | Code | Response | Description |
