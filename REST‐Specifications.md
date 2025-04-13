@@ -11,6 +11,7 @@ Request ▶️ and Response ◀️ Bodies are documented under each specificatio
 |---------|--------|-----------|------|------|----------|-------------|
 | /users | POST | username\<string\>, password\<string\> | Body | 201 | User (*) | Add new user |
 | /users | POST | username\<string\>, password\<string\> | Body | 409 | Error: reason\<string\> | User already exists |
+| /users | POST | username\<string\>, password\<string\> | Body | 400 | Error: reason\<string\> | Username cannot be empty |
 | /users/{userId} | GET | userId\<long\> | Path | 200 | User (*) | Retrieve user profile |
 | /users/{userId} | GET | userId\<long\> | Path | 404 | Error: reason\<string\> | User not found |
 | /users/{userId} | PUT | User | Body | 204 |  | Update user profile |
