@@ -16,7 +16,7 @@ Request ▶️ and Response ◀️ Bodies are documented under each specificatio
 | /users/{userId} | PUT | User | Body | 204 |  | Update user profile |
 | /users/{userId} | PUT | User | Body | 404 | Error: reason\<string\> | User not found |
 | /users/{userId} | DELETE | userId\<long\> | Path | 204 |  | Delete user |
-| /users/{userId} | DELETE | userId\<long\> | Path | 409 | Error: reason\<string\> | foreign key violation, userId referenced on table roadtrip |
+| /users/{userId} | DELETE | userId\<long\> | Path | 409 | Error: reason\<string\> | Foreign key violation, userId referenced on table "roadtrip" |
 
 **▶️ Request Body User:**    
 username\<string\>,  
