@@ -17,6 +17,7 @@ Request ▶️ and Response ◀️ Bodies are documented under each specificatio
 | /users/{userId} | PUT | User | Body | 204 |  | Update user profile |
 | /users/{userId} | PUT | User | Body | 404 | Error: reason\<string\> | User not found |
 | /users/{userId} | PUT | User | Body | 409 | Error: reason\<string\> | Username already taken |
+| /users/{userId} | PUT | User | Body | 400 | Error: reason\<string\> | Username cannot be empty |
 | /users/{userId} | DELETE | userId\<long\> | Path | 204 |  | Delete user |
 | /users/{userId} | DELETE | userId\<long\> | Path | 409 | Error: reason\<string\> | Foreign key violation, userId referenced on table "roadtrip" |
 
