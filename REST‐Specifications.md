@@ -154,41 +154,46 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/pois/{poiId}/comments/{commentId} | DELETE | commentId\<long\> | Path | 204 |  | Delete comment to POI |
 | /roadtrips/{roadtripId}/pois/{poiId}/votes | PUT | Vote data | Body | 204 |  | Vote for a POI |
 
-▶️ Request Body PointOfInterest:
-[
-{
-"name" : \<String\>,
-"coordinate : { "type" : "Point", "coordinate": [\<float\>, \<float\>]},
-"description" : \<String\>,
-"category" : <\PoiCategory\>
-"priority" : <\PoiPriority\>
-}
+**▶️ Request Body PointOfInterest:**
+[  
+    {  
+      "name" : \<String\>,  
+      "coordinate :  
+      { "type" : "Point",  
+        "coordinate": [\<float\>, \<float\>]  
+      },  
+      "description" : \<String\>,  
+      "category" : <\PoiCategory\>,  
+      "priority" : <\PoiPriority\>  
+    }  
 ]
 
 
-▶️ Response Body PointOfInterest: 
-[
-    {
-      "poiId": 1,
-      "name": "Grossmünster",
-      "coordinate": {
-        "type": "Point",
-        "coordinates": [
-          8.5434,
-          47.3700
-        ]
-      },
-      "description": "Berühmte Kirche und Wahrzeichen von Zürich.",
-      "category": "SIGHTSEEING",
-      "priority": "HIGH",
-      "creatorId": 101,
-      "status": "APPROVED",
-      "upvotes": 85,
-      "downvotes": 2,
-      "eligibleVoteCount": 90,
-      "id": "a1"
-    }
-  ]
+**▶️ Response Body PointOfInterest:**
+
+[  
+    {  
+      "poiId": 1,  
+      "name": "Grossmünster",  
+      "coordinate": {  
+        "type": "Point",  
+        "coordinates": [  
+          8.5434,  
+          47.3700  
+        ]  
+      },  
+      "description": "Berühmte Kirche und Wahrzeichen von Zürich.",  
+      "category": "SIGHTSEEING",  
+      "priority": "HIGH",  
+      "creatorId": 101,  
+      "status": "APPROVED",  
+      "upvotes": 85,  
+      "downvotes": 2,  
+      "eligibleVoteCount": 90,  
+      "id": "a1"  
+    }  
+]
+
 ---
 
 
@@ -209,3 +214,10 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/checklist | GET | | | 200 | Checklist (*) | Retrieve checklist for roadtrip |
 | /roadtrips/{roadtripId}/checklist | POST | Checklist data | Body | 201 | Checklist (*) | Add items to checklist |
 | /roadtrips/{roadtripId}/checklist/{checklistItemId} | PUT | checklistItemId\<long\> | Path | 204 |  | Update checklist item |
+***
+
+***
+
+***
+
+***
