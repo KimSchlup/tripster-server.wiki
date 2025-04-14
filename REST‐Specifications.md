@@ -157,11 +157,11 @@ invitationStatus\<InvitationStatus\>
 **▶️ Request Body PointOfInterest:**  
 [
 {
-"name" : <String>,
-"coordinate : { "type" : "Point", "coordinate": [<float>, <float>]},
-"description" : <String>,
-"category" : <PoiCategory>
-"priority" : <PoiPriority>
+"name" : \<String\>,
+"coordinate : { "type" : "Point", "coordinate": [\<float\>, \<float\>]},
+"description" : \<String\>,
+"category" : <\PoiCategory\>
+"priority" : <\PoiPriority\>
 }
 ]
 
