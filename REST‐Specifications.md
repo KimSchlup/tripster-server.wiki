@@ -154,6 +154,29 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/pois/{poiId}/comments/{commentId} | DELETE | commentId\<long\> | Path | 204 |  | Delete comment to POI |
 | /roadtrips/{roadtripId}/pois/{poiId}/votes | PUT | Vote data | Body | 204 |  | Vote for a POI |
 
+Ein Standart Body für POIs sollte etwa so aussehen (OGC GeoJson konformer Standart:)
+[
+    {
+      "poiId": 1,
+      "name": "Grossmünster",
+      "coordinate": {
+        "type": "Point",
+        "coordinates": [
+          8.5434,
+          47.3700
+        ]
+      },
+      "description": "Berühmte Kirche und Wahrzeichen von Zürich.",
+      "category": "SIGHTSEEING",
+      "priority": "HIGH",
+      "creatorId": 101,
+      "status": "APPROVED",
+      "upvotes": 85,
+      "downvotes": 2,
+      "eligibleVoteCount": 90,
+      "id": "a1"
+    }
+  ]
 ---
 
 
