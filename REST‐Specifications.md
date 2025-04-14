@@ -154,7 +154,19 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/pois/{poiId}/comments/{commentId} | DELETE | commentId\<long\> | Path | 204 |  | Delete comment to POI |
 | /roadtrips/{roadtripId}/pois/{poiId}/votes | PUT | Vote data | Body | 204 |  | Vote for a POI |
 
-Ein Standart Body für POIs sollte etwa so aussehen (OGC GeoJson konformer Standart:)
+**▶️ Request Body PointOfInterest:**  
+[
+{
+"name" : <String>,
+"coordinate : { "type" : "Point", "coordinate": [<float>, <float>]},
+"description" : <String>,
+"category" : <PoiCategory>
+"priority" : <PoiPriority>
+}
+]
+
+
+**▶️ Response Body PointOfInterest:**  
 [
     {
       "poiId": 1,
