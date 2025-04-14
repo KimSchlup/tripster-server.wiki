@@ -154,7 +154,7 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/pois/{poiId}/comments/{commentId} | DELETE | commentId\<long\> | Path | 204 |  | Delete comment to POI |
 | /roadtrips/{roadtripId}/pois/{poiId}/votes | PUT | Vote data | Body | 204 |  | Vote for a POI |
 
-**▶️ Request Body PointOfInterest:**  
+▶️ Request Body PointOfInterest:
 [
 {
 "name" : \<String\>,
@@ -166,7 +166,7 @@ invitationStatus\<InvitationStatus\>
 ]
 
 
-**▶️ Response Body PointOfInterest:**  
+▶️ Response Body PointOfInterest: 
 [
     {
       "poiId": 1,
