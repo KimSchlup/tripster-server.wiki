@@ -190,12 +190,19 @@ invitationStatus\<InvitationStatus\>
       "upvotes": 85,  
       "downvotes": 2,  
       "eligibleVoteCount": 90,  
-      "id": "a1"  
+      "id": "a1",  
+      "upvotes": ArrayList\<Long\>,  
+      "downvotes": ArrayList\<Long\>  
     }  
 ]
 
----
 
+**▶️ Request Body Votes:**  
+{  
+      "vote": "upvote"/"downvote"  
+}
+
+---
 
 ## Routes Table
 
