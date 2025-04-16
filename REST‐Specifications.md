@@ -222,7 +222,7 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/checklist | POST | Checklist data | Body | 201 | Checklist (*) | Add items to checklist |
 | /roadtrips/{roadtripId}/checklist/{checklistItemId} | PUT | checklistItemId\<long\> | Path | 204 |  | Update checklist item |
 
-**▶️ Request Body Checklist:**
+**▶️ Request Body Checklist:**  
      name\<string\>,  
      isCompleted\<bool\>,  
      *assignedUser\<string\>,  
@@ -230,7 +230,7 @@ invitationStatus\<InvitationStatus\>
      category\<ChecklistCategory\>  
 
 
-**Response Body Checklist ◀️:**
+**Response Body Checklist ◀️:**  
      checklistElementId\<long\>,  
      name\<string\>,  
      isCompleted\<bool\>,  
