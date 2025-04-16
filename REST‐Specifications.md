@@ -229,13 +229,13 @@ invitationStatus\<InvitationStatus\>
       category\<ChecklistCategory\>
 
 
-**Response Body User ◀️:**
-      checklistElementId\<long\>,
-      name\<string\>,
-      isCompleted\<bool\>,
-      assignedUser\<string\>,
-      priority\<Priority\>,
-      category\<ChecklistCategory\>
+**Response Body Checklist ◀️:**
+      checklistElementId\<long\>,  
+      name\<string\>,  
+      isCompleted\<bool\>,  
+      assignedUser\<string\>,  
+      priority\<Priority\>,  
+      category\<ChecklistCategory\>  
 
 
 ***
