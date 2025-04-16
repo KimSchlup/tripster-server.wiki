@@ -90,6 +90,8 @@ name\<string\>,
 
 **Response Body Roadtrip ◀️:**  
 roadtripId\<long\>,  
+ownerId\<long>\,  
+invitationStatus\<InvitationStatus\>  
 name\<string\>,  
 description\<string\>  
 
