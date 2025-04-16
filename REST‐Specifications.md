@@ -134,7 +134,7 @@ endDate\<Date\>
 | /roadtrips/{roadtripId}/members/{userId} | PUT | userId\<long\> | Body | 200 | | Accept or decline invitation (Owner or Invited User) |
 
 **▶️ Request Body RoadtripMember:**  
-userId\<long\>
+username\<String\>
 
 **Response Body RoadtripMember ◀️:**  
 userId\<long\>,  
