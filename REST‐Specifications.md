@@ -77,11 +77,10 @@ userPreferences
 | Mapping | Method | Parameter | Type | Code | Response | Description |
 |---------|--------|-----------|------|------|----------|-------------|
 | /roadtrips | POST | Roadtrip data | Body | 201 | Roadtrip (*) | Create a new roadtrip |
-| /roadtrips | GET | token\<string\> | Header | 200 | List\<Roadtrip\> | Retrieve all roadtrips of user |
-| /roadtrips/{roadtripId} | GET | roadtripId\<long\> | Path | 200 | Roadtrip (*) | Retrieve a specific roadtrip |
-| /roadtrips/{roadtripId} | DELETE | roadtripId\<long\> | Path | 204 |  | Delete a roadtrip |
-| /roadtrips/{roadtripId} | PUT | Roadtrip data | Body | 204 |  | Update a roadtrip |
-| /roadtrips/last_change | GET | roadtripId\<long\> | Path | 200 | dict{checklist:,map:} | Retrieve last modification times |
+| /roadtrips | GET | token\<string\> | Header | 200 | List\<Roadtrip\> | Retrieve all roadtrips a user is owner/member/invited |
+| /roadtrips/{roadtripId} | GET | roadtripId\<long\> | Path | 200 | Roadtrip (*) | Retrieve a specific roadtrip a user is owner/member |
+| /roadtrips/{roadtripId} | DELETE | roadtripId\<long\> | Path | 204 |  | Delete a roadtrip (user must be owner) |
+| /roadtrips/{roadtripId} | PUT | Roadtrip data | Body | 204 |  | Update a roadtrip (user must be owner) |
 
 **▶️ Request Body Roadtrip:**  
 name\<string\>,  
@@ -101,10 +100,10 @@ description\<string\>
 
 | Mapping | Method | Parameter | Type | Code | Response | Description |
 |---------|--------|-----------|------|------|----------|-------------|
-| /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 200 | RoadtripSettings (*) | Retrieve a specific roadtrip |
-| /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 403 | Error: reason\<string\> | Only the roadtrip owner can access the settings  |
+| /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 200 | RoadtripSettings (*) | Retrieve settings for roadtrip (owner & members) |
+| /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 403 | Error: reason\<string\> | Only the roadtrip owner/member can access the settings  |
 | /roadtrips/{roadtripId}/settings | GET | roadtripId\<long\> | Path | 404 | Error: reason\<string\> | Roadtrip not found  |
-| /roadtrips/{roadtripId}/settings | PUT| RoadtripSettings | Path | 204 |  | Update roadtrip |
+| /roadtrips/{roadtripId}/settings | PUT| RoadtripSettings | Path | 204 |  | Update roadtrip (only owner) |
 
 
 **RequestBody RoadtripSettings ◀️:**  
