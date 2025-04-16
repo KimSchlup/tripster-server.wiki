@@ -223,11 +223,11 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/checklist/{checklistItemId} | PUT | checklistItemId\<long\> | Path | 204 |  | Update checklist item |
 
 **▶️ Request Body Checklist:**
-     name\<string\>,
-     isCompleted\<bool\>,
-     *assignedUser\<string\>,
-     priority \<priority\>,
-     category\<ChecklistCategory\>
+     name\<string\>,  
+     isCompleted\<bool\>,  
+     *assignedUser\<string\>,  
+     priority \<priority\>,  
+     category\<ChecklistCategory\>  
 
 
 **Response Body Checklist ◀️:**
