@@ -131,7 +131,7 @@ endDate\<Date\>
 | /roadtrips/{roadtripId}/members | POST | userId\<long\> | Body | 201 | RoadtripMember | Invite user to Roadtrip / create RoadtripMember |
 | /roadtrips/{roadtripId}/members | GET | | | 200 | List\<User\> | List<RoadtripMember> |
 | /roadtrips/{roadtripId}/members/{userId} | DELETE | userId\<long\> | Path | 204 |  | Remove user from roadtrip |
-| /roadtrips/{roadtripId}/members/{userId} | PUT | userId\<long\> | Body | 200 | RoadtripMember | Accept or decline invitation |
+| /roadtrips/{roadtripId}/members/{userId} | PUT | userId\<long\> | Body | 200 | | Accept or decline invitation (Owner or Invited User) |
 
 **▶️ Request Body RoadtripMember:**  
 userId\<long\>
