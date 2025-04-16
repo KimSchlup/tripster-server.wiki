@@ -221,6 +221,21 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/checklist | GET | | | 200 | Checklist (*) | Retrieve checklist for roadtrip |
 | /roadtrips/{roadtripId}/checklist | POST | Checklist data | Body | 201 | Checklist (*) | Add items to checklist |
 | /roadtrips/{roadtripId}/checklist/{checklistItemId} | PUT | checklistItemId\<long\> | Path | 204 |  | Update checklist item |
+**▶️ Request Body Checklist:**
+      name\<string\>,
+      isCompleted\<bool\>,
+      *assignedUser\<string\>,
+      priority \<priority\>,
+      category\<ChecklistCategory\>
+
+**Response Body User ◀️:**   
+userId\<long\>,
+    checklistElementId\<long\>,
+    name\<string\>,
+    isCompleted\<bool\>,
+    assignedUser\<string\>,
+    priority\<Priority\>,
+    category\<ChecklistCategory\>
 ***
 
 ***
