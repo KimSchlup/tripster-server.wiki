@@ -224,7 +224,7 @@ invitationStatus\<InvitationStatus\>
 
 **▶️ Request Body Checklist:**  
      name\<string\>,  
-     isCompleted\<bool\>,  
+     *isCompleted\<bool\>,  
      *assignedUser\<string\>,  
      priority \<priority\>,  
      category\<ChecklistCategory\>  
