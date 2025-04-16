@@ -228,8 +228,8 @@ invitationStatus\<InvitationStatus\>
       priority \<priority\>,
       category\<ChecklistCategory\>
 
-**Response Body User ◀️:**   
-userId\<long\>,
+
+**Response Body User ◀️:**
     checklistElementId\<long\>,
     name\<string\>,
     isCompleted\<bool\>,
