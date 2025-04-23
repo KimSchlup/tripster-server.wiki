@@ -225,14 +225,14 @@ Post Request Body for Routes:
       "endId": \<Long\>,  
       "travelMode": \<TravelMode\>  
 }  
-**▶️ Request Body Comment:**  
+**▶️ Response Body Routes:**  
 
 ```json
 [
     {
         "startId": <Long>,
         "endId": <Long>,
-        "route": "{\"type\":\"LineString\",\"coordinates\":[[49.41456,8.68095],[49.41484,8.68093],[49.41523,8.68077],[49.41552,8.68068],[49.41598,8.68084],[49.41646,8.68096],[49.41667,8.68093],[49.41691,8.68088],[49.41724,8.68088],[49.41758,8.68094],[49.41993,8.68466],[49.42009,8.68491],[49.42063,8.68581],[49.42048,8.68608],[49.42024,8.68627],[49.41995,8.68639],[49.41967,8.68672],[49.41934,8.68722],[49.4193,8.6873]],\"crs\":{\"type\":\"name\",\"properties\":{\"name\":\"EPSG:4326\"}}}",
+        "route": <LineString>,
         "distance": <Float>,
         "travelTime": <Float>,
         "travelMode": <TravelMode>,
