@@ -152,7 +152,7 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/pois/{poiId} | PUT | POI data | Body | 204 |  | Update a POI |
 | /roadtrips/{roadtripId}/pois/{poiId} | DELETE | poiId\<long\> | Path | 204 |  | Delete a POI |
 | /roadtrips/{roadtripId}/pois/{poiId}/comments | POST | Comment data | Body | 201 | Comment (*) | Add comment to POI |
-| /roadtrips/{roadtripId}/pois/{poiId}/comments/{commentId} | DELETE | commentId\<long\> | Path | 204 |  | Delete comment to POI |
+| /roadtrips/{roadtripId}/pois/{poiId}/comments/{commentId} | DELETE |  | Path | 204 |  | Delete comment to POI |
 | /roadtrips/{roadtripId}/pois/{poiId}/votes | PUT | Vote data | Body | 204 |  | Vote for a POI |
 
 **▶️ Request Body PointOfInterest:**
@@ -203,6 +203,11 @@ invitationStatus\<InvitationStatus\>
       "vote": "upvote"/"downvote"  
 }
 
+**▶️ Request Body Comment:**  
+{  
+      "comment": "comment as a string"  
+}
+
 ---
 
 ## Routes Table
@@ -213,6 +218,13 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/routes | GET | | | 200 | List\<Route\> | Retrieve all routes for a roadtrip |
 | /roadtrips/{roadtripId}/routes | DELETE | | | 204 |  | Delete all routes for a roadtrip |
 
+  
+Post Request Body for Routes:  
+{  
+      "startId": \<Long\>,  
+      "endId": \<Long\>,  
+      "travelMode": \<TravelMode\>  
+}
 ---
 
 ## Checklist Table
