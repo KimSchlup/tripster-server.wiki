@@ -156,58 +156,65 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/pois/{poiId}/votes | PUT | Vote data | Body | 204 |  | Vote for a POI |
 
 **▶️ Request Body PointOfInterest:**
-[  
-    {  
-      "name" : \<String\>,  
-      "coordinate :  
-      { "type" : "Point",  
-        "coordinate": [\<float\>, \<float\>]  
-      },  
-      "description" : \<String\>,  
-      "category" : <\PoiCategory\>,  
-      "priority" : <\PoiPriority\>  
-    }  
+```json
+[
+    {
+        "name" : "<String>",
+        "coordinate" :
+        { "type" : "Point",
+          "coordinate": ["<float>", "<float>"]
+        },
+        "description" : "<String>",
+        "category" : "<PoiCategory>",
+        "priority" : "<PoiPriority>"
+    }
 ]
-
+```
 
 **▶️ Response Body PointOfInterest:**
-
-[  
-    {  
-      "poiId": 1,  
-      "name": "Grossmünster",  
-      "coordinate": {  
-        "type": "Point",  
-        "coordinates": [  
-          8.5434,  
-          47.3700  
-        ]  
-      },  
-      "description": "Berühmte Kirche und Wahrzeichen von Zürich.",  
-      "category": "SIGHTSEEING",  
-      "priority": "HIGH",  
-      "creatorId": 101,  
-      "status": "APPROVED",  
-      "upvotes": 85,  
-      "downvotes": 2,  
-      "eligibleVoteCount": 90,  
-      "id": "a1",  
-      "upvotes": ArrayList\<Long\>,  
-      "downvotes": ArrayList\<Long\>  
-    }  
+```json
+[
+    {
+     "poiId": "<Long>",
+     "name": "<String>",
+     "coordinate": {
+        "type": "Point",
+        "coordinates": [
+          "<Float>",
+          "<Float>"
+        ],
+        "crs": {
+                "type": "name",
+                "properties": {
+                        "name": "EPSG:4326"
+                  }
+                }
+      },
+      "description": "<String>",
+      "category": "<PoiCategory>",
+      "priority": "<Priority>",
+      "creatorId": "<Long>",
+      "status": "<PoiStatus>",
+      "eligibleVoteCount": "<Integer>",
+      "upvotes": "ArrayList<Long>",
+      "downvotes": "ArrayList<Long>"
+    }
 ]
-
+```
 
 **▶️ Request Body Votes:**  
-{  
-      "vote": "upvote"/"downvote"  
+```json
+{
+    "vote": "<String>" 
 }
-
-**▶️ Request Body Comment:**  
+```
+"upvote" or "downvote"  
+**▶️ Request Body Comment:**
+```json
 {  
-      "comment": "comment as a string"  
+      "comment": "<String>"  
 }
-
+```
 ---
 
 ## Routes Table
@@ -220,25 +227,27 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/routes/{routeId} | PUT | | | 204 | Route | update a route identified by the id's |
 
   
-Post Request Body for Routes:  
-{  
-      "startId": \<Long\>,  
-      "endId": \<Long\>,  
-      "travelMode": \<TravelMode\>  
-}  
+**▶️ Post Request Body for Routes:**  
+```json
+{
+    "startId": "<Long>",
+    "endId": "<Long>",
+    "travelMode": "<TravelMode>"
+}
+```
 **▶️ Response Body Routes:**  
 
 ```json
 [
     {
-        "routeId": <Long>,
-        "startId": <Long>,
-        "endId": <Long>,
-        "route": <LineString>,
-        "distance": <Float>,
-        "travelTime": <Float>,
-        "travelMode": <TravelMode>,
-        "status": <AcceptanceStatus>
+        "routeId": "<Long>",
+        "startId": "<Long>",
+        "endId": "<Long>",
+        "route": "<LineString>",
+        "distance": "<Float>",
+        "travelTime": "<Float>",
+        "travelMode": "<TravelMode>",
+        "status": "<AcceptanceStatus>"
     }
 ]
 ```
