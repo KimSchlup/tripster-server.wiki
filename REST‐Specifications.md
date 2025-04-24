@@ -217,6 +217,7 @@ invitationStatus\<InvitationStatus\>
 | /roadtrips/{roadtripId}/routes | POST | Route data | Body | 201 | Route (*) | Add a route to roadtrip |
 | /roadtrips/{roadtripId}/routes | GET | | | 200 | List\<Route\> | Retrieve all routes for a roadtrip |
 | /roadtrips/{roadtripId}/routes | DELETE | | | 204 |  | Delete all routes for a roadtrip |
+| /roadtrips/{roadtripId}/routes/{routeId} | PUT | | | 204 | Route | update a route identified by the id's |
 
   
 Post Request Body for Routes:  
