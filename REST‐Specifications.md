@@ -281,6 +281,27 @@ invitationStatus\<InvitationStatus\>
 
 ***
 
+## Emergency Contacts
+
+| Mapping | Method | Parameter | Type | Code | Response | Description |
+|---------|--------|-----------|------|------|----------|-------------|
+| /users/{userId}/emergency-contacts | GET | | | 200 | List\<EmergencyContacts\> (*) | Retrieve emergency contacts of this user |
+| /users/{userId}/emergency-contacts | POST | Emergency Contact data | Body | 201 | EmergencyContact| Add contacts |
+| /users/{userId}/emergency-contacts{contactId} | PUT | contactId\<long\> | Path | 204 |  | Update emergency contact|  
+| /users/{userId}/emergency-contacts{contactId} | DELETE | contactId\<long\> | Path | 204 |  | Delete emergency contact |  
+
+**▶️ Request Body Emergency Contact:**  
+     *firstName\<string\>,  
+     *lastName\<string\>,  
+     *phoneNumber\<string\>  
+
+
+**Response Body Checklist ◀️:** 
+     contactId\<Long\>,
+     firstName\<string\>,  
+     lastName\<string\>,  
+     phoneNumber\<string\>
+
 ***
 
 ***
