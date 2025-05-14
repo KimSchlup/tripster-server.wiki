@@ -297,9 +297,7 @@ invitationStatus\<InvitationStatus\>
 
 
 **Response Body Checklist ◀️:**   
-  
      contactId\<Long\>,  
-
      firstName\<string\>,    
      lastName\<string\>,  
      phoneNumber\<string\>
